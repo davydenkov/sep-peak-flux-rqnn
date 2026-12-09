@@ -6,7 +6,7 @@ authors:
     given-names: I.
     orcid: "https://orcid.org/0009-0008-7369-5831"
     affiliation: "Space Research Institute of the Russian Academy of Sciences"
-version: "1.1.0"
+version: "2.0.0"
 date-released: "2026-11-06"
 license: MIT
 repository-code: "https://github.com/davydenkov/sep-peak-flux-rqnn"
