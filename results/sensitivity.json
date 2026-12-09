@@ -1,0 +1,159 @@
+{
+ "sens": {
+  "operational scale": {
+   "N": 102,
+   "MAE": 0.538,
+   "bias": -0.0,
+   "fac": 2.76,
+   "w3": 52.0,
+   "r": 0.492
+  },
+  "background subtracted": {
+   "N": 102,
+   "MAE": 0.554,
+   "bias": -0.0,
+   "fac": 2.9,
+   "w3": 52.0,
+   "r": 0.461
+  },
+  "true irradiance (x1/0.7 all)": {
+   "N": 102,
+   "MAE": 0.538,
+   "bias": 0.0,
+   "fac": 2.76,
+   "w3": 52.0,
+   "r": 0.492
+  },
+  "no rescaling after 2020": {
+   "N": 102,
+   "MAE": 0.537,
+   "bias": -0.0,
+   "fac": 2.72,
+   "w3": 52.9,
+   "r": 0.49
+  },
+  "triangular proxy": {
+   "N": 102,
+   "MAE": 0.547,
+   "bias": 0.0,
+   "fac": 2.71,
+   "w3": 52.9,
+   "r": 0.466
+  },
+  "visible disk, |lon|<=90": {
+   "N": 98,
+   "MAE": 0.526,
+   "bias": -0.001,
+   "fac": 2.65,
+   "w3": 54.1,
+   "r": 0.508
+  },
+  "X_int above Balch minimum": {
+   "N": 98,
+   "MAE": 0.533,
+   "bias": 0.027,
+   "fac": 2.69,
+   "w3": 53.1,
+   "r": 0.497
+  },
+  "c25 operational": {
+   "N": 23,
+   "MAE": 0.506,
+   "bias": -0.045,
+   "fac": 3.16,
+   "w3": 47.8,
+   "r": 0.579
+  },
+  "c25 no rescaling": {
+   "N": 23,
+   "MAE": 0.507,
+   "bias": 0.053,
+   "fac": 2.74,
+   "w3": 52.2,
+   "r": 0.579
+  },
+  "garcia": {
+   "N": 102,
+   "MAE": 0.737,
+   "bias": 0.0,
+   "fac": 4.23,
+   "w3": 41.2,
+   "r": 0.418
+  },
+  "garcia EM at maximum": {
+   "N": 102,
+   "MAE": 0.724,
+   "bias": 0.0,
+   "fac": 4.13,
+   "w3": 41.2,
+   "r": 0.43
+  },
+  "garcia true flux (EM+0.155, X/0.7)": {
+   "N": 102,
+   "MAE": 0.708,
+   "bias": 0.0,
+   "fac": 3.8,
+   "w3": 42.2,
+   "r": 0.398
+  },
+  "garcia cool flares": {
+   "N": 95,
+   "MAE": 0.652,
+   "bias": 0.14,
+   "fac": 3.94,
+   "w3": 44.2,
+   "r": 0.451
+  },
+  "balch on cool flares": {
+   "N": 95,
+   "MAE": 0.534,
+   "bias": 0.043,
+   "fac": 2.72,
+   "w3": 52.6,
+   "r": 0.516
+  },
+  "balch on hot flares": {
+   "N": 7,
+   "MAE": 0.588,
+   "bias": -0.588,
+   "fac": 3.16,
+   "w3": 42.9,
+   "r": 0.405
+  },
+  "garcia offset removed (in-sample)": {
+   "N": 102,
+   "MAE": 0.737,
+   "bias": 0.0,
+   "fac": 4.23,
+   "w3": 41.2,
+   "r": 0.418
+  },
+  "garcia cool, offset": {
+   "offset": -0.14,
+   "EM_equiv": -0.06
+  }
+ },
+ "lead": {
+  "balch t_half": {
+   "after_peak_min": 17.791666666666664,
+   "to_onset_h": 2.6416666666666666,
+   "to_max_h": 13.533333333333333,
+   "before_onset_pct": 92.15686274509804,
+   "before_max_pct": 100.0
+  },
+  "garcia t25": {
+   "after_peak_min": 24.5,
+   "to_onset_h": 2.3166666666666664,
+   "to_max_h": 13.516666666666666,
+   "before_onset_pct": 90.19607843137256,
+   "before_max_pct": 100.0
+  },
+  "rqnn issue": {
+   "after_peak_min": 18.183333333333334,
+   "to_onset_h": 2.65,
+   "to_max_h": 13.666666666666666,
+   "before_onset_pct": 91.17647058823529,
+   "before_max_pct": 100.0
+  }
+ }
+}

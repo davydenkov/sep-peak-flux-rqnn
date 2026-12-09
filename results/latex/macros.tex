@@ -1,0 +1,645 @@
+\newcommand{\BalchBias}{$-$0.00}
+\newcommand{\BalchCycBias}{$-$0.04}
+\newcommand{\BalchCycMae}{0.516}
+\newcommand{\BalchCytBias}{$-$0.08}
+\newcommand{\BalchCytMae}{0.520}
+\newcommand{\BalchFac}{3.0}
+\newcommand{\BalchFitBias}{$-$0.01}
+\newcommand{\BalchFitCycBias}{$-$0.02}
+\newcommand{\BalchFitCycMae}{0.517}
+\newcommand{\BalchFitCytBias}{$-$0.10}
+\newcommand{\BalchFitCytMae}{0.524}
+\newcommand{\BalchFitFac}{3.0}
+\newcommand{\BalchFitHi}{0.619}
+\newcommand{\BalchFitLo}{0.478}
+\newcommand{\BalchFitMae}{0.547}
+\newcommand{\BalchFitR}{0.47}
+\newcommand{\BalchFitRho}{0.47}
+\newcommand{\BalchFitRmse}{0.66}
+\newcommand{\BalchFitWten}{86.3}
+\newcommand{\BalchFitWthree}{50.0}
+\newcommand{\BalchGoesBias}{$-$0.36}
+\newcommand{\BalchGoesMae}{0.622}
+\newcommand{\BalchGoesR}{0.54}
+\newcommand{\BalchHi}{0.624}
+\newcommand{\BalchLo}{0.480}
+\newcommand{\BalchLonBias}{$-$0.01}
+\newcommand{\BalchLonCycBias}{$-$0.01}
+\newcommand{\BalchLonCycMae}{0.524}
+\newcommand{\BalchLonCytBias}{$-$0.10}
+\newcommand{\BalchLonCytMae}{0.527}
+\newcommand{\BalchLonFac}{3.2}
+\newcommand{\BalchLonHi}{0.624}
+\newcommand{\BalchLonLo}{0.482}
+\newcommand{\BalchLonMae}{0.551}
+\newcommand{\BalchLonR}{0.45}
+\newcommand{\BalchLonRho}{0.46}
+\newcommand{\BalchLonRmse}{0.66}
+\newcommand{\BalchLonWten}{87.3}
+\newcommand{\BalchLonWthree}{46.1}
+\newcommand{\BalchMae}{0.550}
+\newcommand{\BalchR}{0.47}
+\newcommand{\BalchRho}{0.46}
+\newcommand{\BalchRmse}{0.66}
+\newcommand{\BalchWten}{85.3}
+\newcommand{\BalchWthree}{49.0}
+\newcommand{\BelowHi}{M1.2}
+\newcommand{\BelowLo}{C2.8}
+\newcommand{\BigHi}{50}
+\newcommand{\BigLo}{5}
+\newcommand{\ClimBias}{$-$0.22}
+\newcommand{\ClimCycBias}{$-$0.12}
+\newcommand{\ClimCycMae}{0.599}
+\newcommand{\ClimCytBias}{$-$0.39}
+\newcommand{\ClimCytMae}{0.703}
+\newcommand{\ClimFac}{4.3}
+\newcommand{\ClimGoesMae}{0.693}
+\newcommand{\ClimHi}{0.736}
+\newcommand{\ClimLo}{0.563}
+\newcommand{\ClimMae}{0.647}
+\newcommand{\ClimR}{-0.45}
+\newcommand{\ClimRho}{-0.50}
+\newcommand{\ClimRmse}{0.78}
+\newcommand{\ClimWten}{81.4}
+\newcommand{\ClimWthree}{35.3}
+\newcommand{\CmeA}{1674}
+\newcommand{\CmeB}{1500}
+\newcommand{\CmeC}{1083}
+\newcommand{\EaLawOne}{0.55}
+\newcommand{\EaLawOneBig}{0.87}
+\newcommand{\EaLawSix}{0.56}
+\newcommand{\EaLawSixBig}{0.71}
+\newcommand{\EaLawThree}{0.58}
+\newcommand{\EaLawThreeBig}{0.86}
+\newcommand{\EaLinOne}{0.51}
+\newcommand{\EaLinOneBig}{0.76}
+\newcommand{\EaLinSix}{0.32}
+\newcommand{\EaLinSixBig}{0.45}
+\newcommand{\EaLinThree}{0.40}
+\newcommand{\EaLinThreeBig}{0.65}
+\newcommand{\EaNetOne}{0.48}
+\newcommand{\EaNetOneBig}{0.69}
+\newcommand{\EaNetSix}{0.31}
+\newcommand{\EaNetSixBig}{0.42}
+\newcommand{\EaNetThree}{0.41}
+\newcommand{\EaNetThreeBig}{0.61}
+\newcommand{\EaVqOne}{0.46}
+\newcommand{\EaVqOneBig}{0.66}
+\newcommand{\EaVqSix}{0.34}
+\newcommand{\EaVqSixBig}{0.46}
+\newcommand{\EaVqThree}{0.40}
+\newcommand{\EaVqThreeBig}{0.68}
+\newcommand{\EaVqVsLinOne}{$-$0.047 [$-$0.085, $-$0.009]}
+\newcommand{\EarlyBalchBias}{0.23}
+\newcommand{\EarlyBalchMae}{0.45}
+\newcommand{\EarlyBig}{1}
+\newcommand{\EarlyCme}{1453}
+\newcommand{\EarlyEast}{7}
+\newcommand{\EarlyFitBias}{0.23}
+\newcommand{\EarlyFitMae}{0.45}
+\newcommand{\EarlyLon}{W59}
+\newcommand{\EarlyN}{43}
+\newcommand{\EarlyNOne}{95}
+\newcommand{\EarlyNSix}{64}
+\newcommand{\EarlyNThree}{77}
+\newcommand{\EarlyOne}{$-$0.04 [$-$0.09, $-$0.00]}
+\newcommand{\EarlyPfu}{3}
+\newcommand{\EarlyRqBias}{0.23}
+\newcommand{\EarlyRqMae}{0.45}
+\newcommand{\EarlySix}{$-$0.24 [$-$0.33, $-$0.14]}
+\newcommand{\EarlyThree}{$-$0.18 [$-$0.26, $-$0.11]}
+\newcommand{\EarlyX}{0.10}
+\newcommand{\EntStaged}{0.532}
+\newcommand{\EntStagedCyc}{0.484}
+\newcommand{\EntStagedDiff}{$-$0.003 [$-$0.015, $+$0.010]}
+\newcommand{\EntVq}{0.540}
+\newcommand{\EntVqCyc}{0.499}
+\newcommand{\EntVqDiff}{$+$0.005 [$-$0.004, $+$0.014]}
+\newcommand{\ExHyb}{2.70}
+\newcommand{\ExHybAbove}{50}
+\newcommand{\ExMlp}{1.07}
+\newcommand{\ExMlpAbove}{0}
+\newcommand{\ExR}{0.14}
+\newcommand{\ExTrunc}{7.65}
+\newcommand{\ExTruncAbove}{83}
+\newcommand{\ExpEph}{0.64}
+\newcommand{\ExpEphHi}{0.87}
+\newcommand{\ExpEphLo}{0.45}
+\newcommand{\ExpEphTwo}{0.80}
+\newcommand{\ExpEphTwoHi}{1.04}
+\newcommand{\ExpEphTwoLo}{0.58}
+\newcommand{\ExpGoes}{0.83}
+\newcommand{\ExpGoesHi}{1.12}
+\newcommand{\ExpGoesLo}{0.59}
+\newcommand{\FirstDate}{4 November 1997}
+\newcommand{\GBalchMae}{0.622}
+\newcommand{\GClimMae}{0.710}
+\newcommand{\GFitMae}{0.594}
+\newcommand{\GN}{102}
+\newcommand{\GQbMae}{0.569}
+\newcommand{\GRqMae}{0.587}
+\newcommand{\GamHi}{4.5}
+\newcommand{\GamLo}{1.4}
+\newcommand{\GamMed}{2.6}
+\newcommand{\GapQ}{0.01}
+\newcommand{\GapQRf}{0.17}
+\newcommand{\GapRf}{0.24}
+\newcommand{\GapRidge}{0.05}
+\newcommand{\GapRq}{0.07}
+\newcommand{\GarEMEquiv}{-0.06}
+\newcommand{\GarOffset}{-0.14}
+\newcommand{\GarciaBias}{$-$0.00}
+\newcommand{\GarciaCycBias}{$-$0.43}
+\newcommand{\GarciaCycMae}{0.948}
+\newcommand{\GarciaCytBias}{0.07}
+\newcommand{\GarciaCytMae}{0.641}
+\newcommand{\GarciaFac}{4.4}
+\newcommand{\GarciaFitBias}{$-$0.00}
+\newcommand{\GarciaFitCycBias}{$-$0.06}
+\newcommand{\GarciaFitCycMae}{0.584}
+\newcommand{\GarciaFitCytBias}{$-$0.09}
+\newcommand{\GarciaFitCytMae}{0.540}
+\newcommand{\GarciaFitFac}{3.5}
+\newcommand{\GarciaFitHi}{0.637}
+\newcommand{\GarciaFitLo}{0.488}
+\newcommand{\GarciaFitMae}{0.561}
+\newcommand{\GarciaFitR}{0.40}
+\newcommand{\GarciaFitRho}{0.41}
+\newcommand{\GarciaFitRmse}{0.68}
+\newcommand{\GarciaFitWten}{85.3}
+\newcommand{\GarciaFitWthree}{44.1}
+\newcommand{\GarciaHi}{0.866}
+\newcommand{\GarciaLo}{0.628}
+\newcommand{\GarciaMae}{0.744}
+\newcommand{\GarciaR}{0.41}
+\newcommand{\GarciaRho}{0.46}
+\newcommand{\GarciaRmse}{0.97}
+\newcommand{\GarciaWten}{75.5}
+\newcommand{\GarciaWthree}{40.2}
+\newcommand{\GeDiffFt}{0.27}
+\newcommand{\GeGamHi}{3.3}
+\newcommand{\GeGamLo}{2.1}
+\newcommand{\GeHardFt}{0.09}
+\newcommand{\GeMaxFacFt}{14}
+\newcommand{\GeN}{103}
+\newcommand{\GePFt}{9.5e-09}
+\newcommand{\GeR}{0.92}
+\newcommand{\GeRhoFt}{$-$0.53}
+\newcommand{\GeSlope}{1.07}
+\newcommand{\GeSoftFt}{-0.18}
+\newcommand{\GtBias}{$-$0.01}
+\newcommand{\GtCyc}{0.573}
+\newcommand{\GtFac}{3.3}
+\newcommand{\GtMae}{0.549}
+\newcommand{\GtR}{0.44}
+\newcommand{\GtVsBalch}{$-$0.001 [$-$0.048, $+$0.045]}
+\newcommand{\GtVsBalchCyc}{$+$0.057 [$-$0.043, $+$0.153]}
+\newcommand{\GtVsBalchP}{0.95}
+\newcommand{\GtVsFit}{$+$0.002 [$-$0.033, $+$0.036]}
+\newcommand{\GtVsFitCyc}{$+$0.056 [$-$0.016, $+$0.128]}
+\newcommand{\GtVsFitP}{0.99}
+\newcommand{\GtVsQuad}{$+$0.029 [$-$0.019, $+$0.076]}
+\newcommand{\GtVsQuadP}{0.26}
+\newcommand{\GtVsRf}{$+$0.021 [$-$0.019, $+$0.061]}
+\newcommand{\GtVsRfP}{0.33}
+\newcommand{\GtVsRidge}{$-$0.029 [$-$0.058, $-$0.000]}
+\newcommand{\GtVsRidgeP}{0.09}
+\newcommand{\GvFactor}{1.2}
+\newcommand{\GvRand}{0.014}
+\newcommand{\GvTwelve}{0.0076}
+\newcommand{\GvTwo}{0.050}
+\newcommand{\GzBias}{$-$0.01}
+\newcommand{\GzCyc}{0.532}
+\newcommand{\GzFac}{3.2}
+\newcommand{\GzMae}{0.536}
+\newcommand{\GzR}{0.48}
+\newcommand{\GzVsBalch}{$-$0.013 [$-$0.053, $+$0.026]}
+\newcommand{\GzVsBalchP}{0.73}
+\newcommand{\GzVsFit}{$-$0.010 [$-$0.040, $+$0.019]}
+\newcommand{\GzVsFitP}{0.47}
+\newcommand{\GzVsOld}{$+$0.008 [$-$0.002, $+$0.019]}
+\newcommand{\GzVsOldP}{0.15}
+\newcommand{\GzVsQuad}{$+$0.017 [$-$0.025, $+$0.059]}
+\newcommand{\GzVsQuadP}{0.49}
+\newcommand{\IntNo}{0.552}
+\newcommand{\IntYes}{0.556}
+\newcommand{\LastDate}{18 January 2026}
+\newcommand{\LateBalchBias}{$-$0.26}
+\newcommand{\LateBalchMae}{0.62}
+\newcommand{\LateBig}{12}
+\newcommand{\LateCme}{1544}
+\newcommand{\LateEast}{28}
+\newcommand{\LateFitBias}{$-$0.29}
+\newcommand{\LateFitMae}{0.63}
+\newcommand{\LateLon}{W17}
+\newcommand{\LateN}{32}
+\newcommand{\LatePfu}{19}
+\newcommand{\LateRqBias}{$-$0.30}
+\newcommand{\LateRqMae}{0.62}
+\newcommand{\LateX}{0.17}
+\newcommand{\LcLawFull}{0.533}
+\newcommand{\LcLawGap}{-0.010}
+\newcommand{\LcLawSmall}{0.550}
+\newcommand{\LcMlpFull}{0.508}
+\newcommand{\LcMlpGap}{0.005}
+\newcommand{\LcMlpSmall}{0.578}
+\newcommand{\LcRfFull}{0.533}
+\newcommand{\LcRfGap}{0.164}
+\newcommand{\LcRfSixFull}{0.534}
+\newcommand{\LcRfSixGap}{0.200}
+\newcommand{\LcRfSixSmall}{0.554}
+\newcommand{\LcRfSmall}{0.582}
+\newcommand{\LcRidgeFull}{0.538}
+\newcommand{\LcRidgeGap}{-0.006}
+\newcommand{\LcRidgeSmall}{0.625}
+\newcommand{\LcRqFull}{0.528}
+\newcommand{\LcRqGap}{0.007}
+\newcommand{\LcRqSixFull}{0.520}
+\newcommand{\LcRqSixGap}{0.020}
+\newcommand{\LcRqSixSmall}{0.590}
+\newcommand{\LcRqSmall}{0.554}
+\newcommand{\LeadBefore}{91}
+\newcommand{\LeadGar}{24}
+\newcommand{\LeadHalf}{18}
+\newcommand{\LeadMax}{13.7}
+\newcommand{\LeadOnset}{2.6}
+\newcommand{\LeadPeak}{18}
+\newcommand{\LinB}{0.64}
+\newcommand{\LinHi}{0.86}
+\newcommand{\LinLo}{0.45}
+\newcommand{\MedCov}{100}
+\newcommand{\MidBalchBias}{$-$0.07}
+\newcommand{\MidBalchMae}{0.64}
+\newcommand{\MidBig}{5}
+\newcommand{\MidCme}{1582}
+\newcommand{\MidEast}{15}
+\newcommand{\MidFitBias}{$-$0.05}
+\newcommand{\MidFitMae}{0.61}
+\newcommand{\MidLon}{W47}
+\newcommand{\MidN}{27}
+\newcommand{\MidPfu}{5}
+\newcommand{\MidRqBias}{$-$0.05}
+\newcommand{\MidRqMae}{0.63}
+\newcommand{\MidX}{0.09}
+\newcommand{\MlpQ}{0.522}
+\newcommand{\NAlpha}{3}
+\newcommand{\NBelowVertex}{4}
+\newcommand{\NBig}{18}
+\newcommand{\NBigLow}{54}
+\newcommand{\NCycA}{55}
+\newcommand{\NCycB}{24}
+\newcommand{\NCycC}{23}
+\newcommand{\NDrop}{9}
+\newcommand{\NEph}{103}
+\newcommand{\NNoPrior}{27}
+\newcommand{\NNoaa}{112}
+\newcommand{\NScore}{102}
+\newcommand{\NdBalchFive}{0.027}
+\newcommand{\NdBalchMiss}{0.558}
+\newcommand{\NdBalchScale}{0.562}
+\newcommand{\NdBalchThree}{0.010}
+\newcommand{\NdFitFive}{0.016}
+\newcommand{\NdFitMiss}{0.549}
+\newcommand{\NdFitScale}{0.551}
+\newcommand{\NdFitThree}{0.006}
+\newcommand{\NdGtFive}{0.024}
+\newcommand{\NdGtMiss}{0.604}
+\newcommand{\NdGtScale}{0.552}
+\newcommand{\NdGtThree}{0.011}
+\newcommand{\NdNoentFive}{0.022}
+\newcommand{\NdNoentMiss}{0.615}
+\newcommand{\NdNoentScale}{0.561}
+\newcommand{\NdNoentThree}{0.011}
+\newcommand{\NdQbFive}{0.026}
+\newcommand{\NdQbMiss}{0.658}
+\newcommand{\NdQbScale}{0.559}
+\newcommand{\NdQbThree}{0.013}
+\newcommand{\NdQuadFive}{0.034}
+\newcommand{\NdQuadMiss}{0.535}
+\newcommand{\NdQuadScale}{0.531}
+\newcommand{\NdQuadThree}{0.013}
+\newcommand{\NdRfFive}{0.029}
+\newcommand{\NdRfMiss}{0.628}
+\newcommand{\NdRfScale}{0.544}
+\newcommand{\NdRfThree}{0.011}
+\newcommand{\NdRidgeFive}{0.004}
+\newcommand{\NdRidgeMiss}{0.623}
+\newcommand{\NdRidgeScale}{0.581}
+\newcommand{\NdRidgeThree}{0.001}
+\newcommand{\NoiseHalf}{0.28}
+\newcommand{\NoiseSd}{0.57}
+\newcommand{\NzBalchAllFive}{$-$0.004 [$-$0.017, $+$0.010]}
+\newcommand{\NzBalchAllThree}{$+$0.000 [$-$0.007, $+$0.008]}
+\newcommand{\NzBalchMaeFive}{$-$0.017 [$-$0.055, $+$0.020]}
+\newcommand{\NzBalchXrFive}{$-$0.003 [$-$0.017, $+$0.010]}
+\newcommand{\NzEntDegFive}{$+$0.002 [$-$0.004, $+$0.007]}
+\newcommand{\NzEntShiftFive}{$-$0.001 [$-$0.005, $+$0.003]}
+\newcommand{\NzEntShiftThree}{$+$0.001 [$-$0.003, $+$0.004]}
+\newcommand{\NzFitAllFive}{$+$0.007 [$-$0.005, $+$0.019]}
+\newcommand{\NzMissBalch}{$+$0.046 [$-$0.018, $+$0.111]}
+\newcommand{\NzMissQuad}{$+$0.069 [$+$0.017, $+$0.122]}
+\newcommand{\NzQbFitFive}{$+$0.009 [$-$0.002, $+$0.020]}
+\newcommand{\NzQuadAllFive}{$-$0.011 [$-$0.026, $+$0.004]}
+\newcommand{\NzQuadMaeFive}{$+$0.006 [$-$0.030, $+$0.042]}
+\newcommand{\NzRidgeXrFive}{$+$0.020 [$+$0.010, $+$0.030]}
+\newcommand{\OAbove}{0}
+\newcommand{\OFlBalch}{0.42}
+\newcommand{\OFlBalchMax}{110}
+\newcommand{\OFlGb}{0.46}
+\newcommand{\OFlGbMax}{64}
+\newcommand{\OFlLaw}{0.55}
+\newcommand{\OFlLawMax}{28}
+\newcommand{\OFlRf}{0.51}
+\newcommand{\OFlRfMax}{57}
+\newcommand{\OFlRq}{0.54}
+\newcommand{\OFlRqMax}{17}
+\newcommand{\OFlRqSix}{0.66}
+\newcommand{\OFlRqSixMax}{13}
+\newcommand{\OPkBalch}{0.91}
+\newcommand{\OPkBalchMax}{58}
+\newcommand{\OPkQuad}{1.05}
+\newcommand{\OPkQuadMax}{45}
+\newcommand{\OPkRf}{1.12}
+\newcommand{\OPkRfMax}{23}
+\newcommand{\OPkRq}{1.15}
+\newcommand{\OPkRqMax}{12}
+\newcommand{\OPkTrainMax}{50}
+\newcommand{\OffBalch}{$-$0.92}
+\newcommand{\OffGarcia}{$-$0.28}
+\newcommand{\PBalchClim}{$-$0.097 [$-$0.182, $-$0.013]}
+\newcommand{\PChronoBalch}{$+$0.046 [$-$0.056, $+$0.150]}
+\newcommand{\PChronoFit}{$+$0.047 [$-$0.028, $+$0.127]}
+\newcommand{\PCycBalch}{$+$0.057 [$-$0.043, $+$0.152]}
+\newcommand{\PCycFit}{$+$0.056 [$-$0.018, $+$0.126]}
+\newcommand{\PFitClim}{$-$0.100 [$-$0.172, $-$0.028]}
+\newcommand{\PGarFit}{$+$0.014 [$-$0.023, $+$0.052]}
+\newcommand{\PLonFit}{$+$0.004 [$-$0.000, $+$0.007]}
+\newcommand{\PQuadBalch}{$-$0.030 [$-$0.063, $-$0.001]}
+\newcommand{\PQuadCycBalch}{$-$0.010 [$-$0.106, $+$0.057]}
+\newcommand{\PQuadFit}{$-$0.027 [$-$0.057, $+$0.003]}
+\newcommand{\PRiseLon}{0.0001}
+\newcommand{\PRqBalch}{$-$0.001 [$-$0.048, $+$0.044]}
+\newcommand{\PRqBalchFit}{$+$0.002 [$-$0.034, $+$0.037]}
+\newcommand{\PRqClim}{$-$0.099 [$-$0.168, $-$0.031]}
+\newcommand{\PRqGarcia}{$-$0.196 [$-$0.324, $-$0.077]}
+\newcommand{\PRqGarciaFit}{$-$0.012 [$-$0.059, $+$0.034]}
+\newcommand{\PRqLon}{$-$0.002 [$-$0.038, $+$0.034]}
+\newcommand{\PRqQuad}{$+$0.029 [$-$0.019, $+$0.076]}
+\newcommand{\PRqRf}{$+$0.021 [$-$0.019, $+$0.061]}
+\newcommand{\PTwoBalchClim}{$-$0.128 [$-$0.213, $-$0.043]}
+\newcommand{\PTwoBalchClimP}{0.01}
+\newcommand{\PTwoBalchMae}{0.567}
+\newcommand{\PTwoClimMae}{0.695}
+\newcommand{\PTwoEarlyBias}{$+$0.07}
+\newcommand{\PTwoEarlyN}{57}
+\newcommand{\PTwoFitMae}{0.568}
+\newcommand{\PTwoLateBias}{$-$0.12}
+\newcommand{\PTwoLateN}{25}
+\newcommand{\PTwoN}{102}
+\newcommand{\PTwoQuadFit}{$-$0.022 [$-$0.056, $+$0.015]}
+\newcommand{\PTwoQuadFitP}{0.03}
+\newcommand{\PTwoQuadMae}{0.547}
+\newcommand{\PTwoRfMae}{0.557}
+\newcommand{\PTwoVqrBalch}{$-$0.011 [$-$0.043, $+$0.020]}
+\newcommand{\PTwoVqrBalchP}{0.41}
+\newcommand{\PTwoVqrFit}{$-$0.012 [$-$0.043, $+$0.018]}
+\newcommand{\PTwoVqrFitP}{0.40}
+\newcommand{\PTwoVqrMae}{0.556}
+\newcommand{\PfuA}{18.7}
+\newcommand{\PfuB}{3.4}
+\newcommand{\PfuC}{5.0}
+\newcommand{\QBalchBias}{$-$0.01}
+\newcommand{\QBalchCyc}{0.487}
+\newcommand{\QBalchFac}{2.9}
+\newcommand{\QBalchMae}{0.535}
+\newcommand{\QBalchR}{0.48}
+\newcommand{\QBalchVsFit}{$-$0.012 [$-$0.033, $+$0.009]}
+\newcommand{\QBalchVsFitCyc}{$-$0.030 [$-$0.082, $+$0.015]}
+\newcommand{\QBalchVsFitP}{0.30}
+\newcommand{\QBalchVsLon}{$-$0.015 [$-$0.037, $+$0.006]}
+\newcommand{\QBalchVsLonP}{0.13}
+\newcommand{\QBalchVsPub}{$-$0.015 [$-$0.045, $+$0.015]}
+\newcommand{\QBalchVsPubCyc}{$-$0.029 [$-$0.103, $+$0.025]}
+\newcommand{\QBalchVsPubP}{0.08}
+\newcommand{\QBalchVsQuad}{$+$0.015 [$-$0.020, $+$0.049]}
+\newcommand{\QBalchVsQuadP}{0.16}
+\newcommand{\QBalchVsRf}{$+$0.006 [$-$0.042, $+$0.052]}
+\newcommand{\QBalchVsRfP}{0.62}
+\newcommand{\QBalchVsRidge}{$-$0.019 [$-$0.039, $+$0.002]}
+\newcommand{\QBalchVsRidgeP}{0.11}
+\newcommand{\QBothBias}{$-$0.01}
+\newcommand{\QBothCyc}{0.511}
+\newcommand{\QBothFac}{3.1}
+\newcommand{\QBothMae}{0.532}
+\newcommand{\QBothR}{0.50}
+\newcommand{\QBothVsFit}{$-$0.015 [$-$0.043, $+$0.011]}
+\newcommand{\QBothVsFitP}{0.42}
+\newcommand{\QCycBias}{$+$0.01}
+\newcommand{\QGarBias}{$-$0.01}
+\newcommand{\QGarCyc}{0.546}
+\newcommand{\QGarFac}{3.3}
+\newcommand{\QGarMae}{0.546}
+\newcommand{\QGarR}{0.47}
+\newcommand{\QGarVsFit}{$-$0.015 [$-$0.057, $+$0.026]}
+\newcommand{\QGarVsFitP}{0.69}
+\newcommand{\QuadBias}{0.00}
+\newcommand{\QuadCoA}{1.79}
+\newcommand{\QuadCoAHi}{2.12}
+\newcommand{\QuadCoALo}{1.53}
+\newcommand{\QuadCoB}{1.32}
+\newcommand{\QuadCoBHi}{1.94}
+\newcommand{\QuadCoBLo}{0.86}
+\newcommand{\QuadCoC}{0.33}
+\newcommand{\QuadCoCHi}{0.60}
+\newcommand{\QuadCoCLo}{0.12}
+\newcommand{\QuadCycBias}{$-$0.00}
+\newcommand{\QuadCycMae}{0.505}
+\newcommand{\QuadCytBias}{$-$0.10}
+\newcommand{\QuadCytMae}{0.498}
+\newcommand{\QuadExpMid}{0.66}
+\newcommand{\QuadExpTop}{1.32}
+\newcommand{\QuadFac}{2.7}
+\newcommand{\QuadHi}{0.595}
+\newcommand{\QuadLo}{0.448}
+\newcommand{\QuadMae}{0.520}
+\newcommand{\QuadR}{0.51}
+\newcommand{\QuadRho}{0.46}
+\newcommand{\QuadRmse}{0.64}
+\newcommand{\QuadVertex}{0.010}
+\newcommand{\QuadWten}{86.3}
+\newcommand{\QuadWthree}{52.9}
+\newcommand{\QuintRes}{$+$0.12, $-$0.11, $-$0.28, $+$0.14, $+$0.15}
+\newcommand{\ResCme}{0.18}
+\newcommand{\ResCmeHolm}{1.00}
+\newcommand{\ResCmeN}{80}
+\newcommand{\ResCmeP}{0.117}
+\newcommand{\ResCmePre}{0.24}
+\newcommand{\ResCmePreHolm}{0.86}
+\newcommand{\ResCmePreN}{67}
+\newcommand{\ResCmePreP}{0.051}
+\newcommand{\ResDelay}{$-$0.10}
+\newcommand{\ResDelayHolm}{1.00}
+\newcommand{\ResDelayN}{102}
+\newcommand{\ResDelayP}{0.321}
+\newcommand{\ResGamEph}{0.20}
+\newcommand{\ResGamEphP}{0.045}
+\newcommand{\ResGamGoes}{$-$0.03}
+\newcommand{\ResGamGoesP}{0.759}
+\newcommand{\ResLon}{$-$0.18}
+\newcommand{\ResLonHolm}{1.00}
+\newcommand{\ResLonN}{102}
+\newcommand{\ResLonP}{0.078}
+\newcommand{\RfAllBias}{$-$0.01}
+\newcommand{\RfAllCycBias}{0.08}
+\newcommand{\RfAllCycMae}{0.652}
+\newcommand{\RfAllCytBias}{$-$0.16}
+\newcommand{\RfAllCytMae}{0.501}
+\newcommand{\RfAllFac}{3.3}
+\newcommand{\RfAllHi}{0.623}
+\newcommand{\RfAllLo}{0.473}
+\newcommand{\RfAllMae}{0.546}
+\newcommand{\RfAllR}{0.45}
+\newcommand{\RfAllRho}{0.37}
+\newcommand{\RfAllRmse}{0.67}
+\newcommand{\RfAllWten}{86.3}
+\newcommand{\RfAllWthree}{46.1}
+\newcommand{\RfBias}{0.00}
+\newcommand{\RfCycBias}{0.03}
+\newcommand{\RfCycMae}{0.567}
+\newcommand{\RfCytBias}{$-$0.14}
+\newcommand{\RfCytMae}{0.500}
+\newcommand{\RfFac}{3.0}
+\newcommand{\RfHi}{0.608}
+\newcommand{\RfLo}{0.453}
+\newcommand{\RfMae}{0.527}
+\newcommand{\RfQCyc}{0.546}
+\newcommand{\RfQMae}{0.529}
+\newcommand{\RfQVsLon}{$-$0.021 [$-$0.073, $+$0.031]}
+\newcommand{\RfQVsLonP}{0.37}
+\newcommand{\RfQVsQuad}{$+$0.010 [$-$0.037, $+$0.056]}
+\newcommand{\RfQVsQuadP}{0.62}
+\newcommand{\RfR}{0.45}
+\newcommand{\RfRho}{0.40}
+\newcommand{\RfRmse}{0.66}
+\newcommand{\RfWten}{83.3}
+\newcommand{\RfWthree}{51.0}
+\newcommand{\RhoRiseLon}{$-$0.37}
+\newcommand{\RidgeQMae}{0.554}
+\newcommand{\RqBias}{$-$0.01}
+\newcommand{\RqCycBias}{$-$0.03}
+\newcommand{\RqCycMae}{0.573}
+\newcommand{\RqCytBias}{$-$0.14}
+\newcommand{\RqCytMae}{0.510}
+\newcommand{\RqFac}{3.3}
+\newcommand{\RqHi}{0.624}
+\newcommand{\RqLo}{0.479}
+\newcommand{\RqMae}{0.549}
+\newcommand{\RqR}{0.44}
+\newcommand{\RqRho}{0.42}
+\newcommand{\RqRmse}{0.67}
+\newcommand{\RqVsMlp}{$+$0.013 [$-$0.021, $+$0.047]}
+\newcommand{\RqVsSur}{$+$0.027 [$-$0.002, $+$0.056]}
+\newcommand{\RqWten}{85.3}
+\newcommand{\RqWthree}{47.1}
+\newcommand{\RqZeroBias}{$-$0.01}
+\newcommand{\RqZeroCycBias}{0.03}
+\newcommand{\RqZeroCycMae}{0.532}
+\newcommand{\RqZeroCytBias}{$-$0.14}
+\newcommand{\RqZeroCytMae}{0.513}
+\newcommand{\RqZeroFac}{3.2}
+\newcommand{\RqZeroHi}{0.607}
+\newcommand{\RqZeroLo}{0.467}
+\newcommand{\RqZeroMae}{0.536}
+\newcommand{\RqZeroR}{0.48}
+\newcommand{\RqZeroRho}{0.47}
+\newcommand{\RqZeroRmse}{0.65}
+\newcommand{\RqZeroWten}{87.3}
+\newcommand{\RqZeroWthree}{46.1}
+\newcommand{\RxEph}{0.49}
+\newcommand{\RxEphTwo}{0.55}
+\newcommand{\RxGoes}{0.54}
+\newcommand{\SecRf}{0.2}
+\newcommand{\SecRq}{259}
+\newcommand{\SenBgBias}{$-$0.00}
+\newcommand{\SenBgMae}{0.554}
+\newcommand{\SenBgN}{102}
+\newcommand{\SenCoolBias}{0.04}
+\newcommand{\SenCoolMae}{0.534}
+\newcommand{\SenCoolN}{95}
+\newcommand{\SenCycNoBias}{0.05}
+\newcommand{\SenCycNoMae}{0.507}
+\newcommand{\SenCycNoN}{23}
+\newcommand{\SenDiskBias}{$-$0.00}
+\newcommand{\SenDiskMae}{0.526}
+\newcommand{\SenDiskN}{98}
+\newcommand{\SenGarCoolBias}{0.14}
+\newcommand{\SenGarCoolMae}{0.652}
+\newcommand{\SenGarCoolN}{95}
+\newcommand{\SenGarTrueBias}{0.00}
+\newcommand{\SenGarTrueMae}{0.708}
+\newcommand{\SenGarTrueN}{102}
+\newcommand{\SenMinBias}{0.03}
+\newcommand{\SenMinMae}{0.533}
+\newcommand{\SenMinN}{98}
+\newcommand{\SenOpBias}{$-$0.00}
+\newcommand{\SenOpMae}{0.538}
+\newcommand{\SenOpN}{102}
+\newcommand{\SenTriBias}{0.00}
+\newcommand{\SenTriMae}{0.547}
+\newcommand{\SenTriN}{102}
+\newcommand{\SenTrueBias}{0.00}
+\newcommand{\SenTrueMae}{0.538}
+\newcommand{\SenTrueN}{102}
+\newcommand{\SmMlp}{0.01}
+\newcommand{\SmQuad}{0.02}
+\newcommand{\SmRf}{4.59}
+\newcommand{\SmRq}{0.15}
+\newcommand{\SurR}{0.52}
+\newcommand{\SurSixHar}{0.541}
+\newcommand{\SurSixHarD}{$-$0.005 [$-$0.033, $+$0.023]}
+\newcommand{\SurSixOne}{0.520}
+\newcommand{\SurSixOneD}{$+$0.017 [$-$0.005, $+$0.038]}
+\newcommand{\SurSixTri}{0.549}
+\newcommand{\SurSixTriD}{$-$0.013 [$-$0.042, $+$0.017]}
+\newcommand{\SurTwelveHar}{0.555}
+\newcommand{\SurTwelveHarD}{$-$0.007 [$-$0.035, $+$0.022]}
+\newcommand{\SurTwelveOne}{0.529}
+\newcommand{\SurTwelveOneD}{$+$0.020 [$-$0.002, $+$0.041]}
+\newcommand{\SurTwelveTri}{0.560}
+\newcommand{\SurTwelveTriD}{$-$0.012 [$-$0.045, $+$0.022]}
+\newcommand{\SurTwoHar}{0.524}
+\newcommand{\SurTwoHarD}{$+$0.011 [$-$0.023, $+$0.044]}
+\newcommand{\SurTwoOne}{0.508}
+\newcommand{\SurTwoOneD}{$+$0.027 [$-$0.003, $+$0.056]}
+\newcommand{\SurTwoTri}{0.519}
+\newcommand{\SurTwoTriD}{$+$0.016 [$-$0.017, $+$0.049]}
+\newcommand{\SurVsBalch}{$-$0.042 [$-$0.081, $-$0.005]}
+\newcommand{\SurVsFit}{$-$0.039 [$-$0.075, $-$0.004]}
+\newcommand{\SurVsQuad}{$-$0.011 [$-$0.040, $+$0.015]}
+\newcommand{\TpkMed}{1.6}
+\newcommand{\TpkWithin}{82}
+\newcommand{\Trunc}{2}
+\newcommand{\TruncB}{0.70}
+\newcommand{\TruncHi}{1.02}
+\newcommand{\TruncLo}{0.40}
+\newcommand{\TruncN}{74}
+\newcommand{\TruncS}{0.61}
+\newcommand{\VqBest}{0.528}
+\newcommand{\VqBestVsBalch}{$-$0.022 [$-$0.058, $+$0.014]}
+\newcommand{\VqBestVsFit}{$-$0.019 [$-$0.047, $+$0.009]}
+\newcommand{\VqBestVsQuad}{$+$0.008 [$-$0.030, $+$0.046]}
+\newcommand{\VqDiffGTx}{--}
+\newcommand{\VqDiffGZx}{$+$0.008 [$-$0.002, $+$0.019]}
+\newcommand{\VqDiffQbalch}{$+$0.000 [$-$0.004, $+$0.005]}
+\newcommand{\VqOneDiffGTx}{--}
+\newcommand{\VqOneDiffGZx}{$+$0.007 [$-$0.005, $+$0.020]}
+\newcommand{\VqOneDiffQbalch}{$+$0.040 [$+$0.005, $+$0.075]}
+\newcommand{\VqOneGTx}{0.546}
+\newcommand{\VqOneGZx}{0.536}
+\newcommand{\VqOneQbalch}{0.575}
+\newcommand{\VqThreeGTx}{0.549}
+\newcommand{\VqThreeGZx}{0.536}
+\newcommand{\VqThreeQbalch}{0.535}
+\newcommand{\XintA}{0.15}
+\newcommand{\XintB}{0.11}
+\newcommand{\XintC}{0.09}

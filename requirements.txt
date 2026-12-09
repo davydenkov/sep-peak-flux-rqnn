@@ -1,0 +1,6 @@
+# Python 3.13 (revision run, Linux); the first version used PyTorch, the revision simulates the circuits in NumPy (rqnn/rqnn_np.py)
+numpy>=2.4
+pandas>=3.0
+scipy>=1.17
+scikit-learn>=1.9
+matplotlib>=3.10

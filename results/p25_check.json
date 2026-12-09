@@ -1,0 +1,23 @@
+{
+ "macros": {
+  "PTwoN": "102",
+  "PTwoClimMae": "0.695",
+  "PTwoBalchMae": "0.567",
+  "PTwoFitMae": "0.568",
+  "PTwoQuadMae": "0.547",
+  "PTwoRfMae": "0.557",
+  "PTwoVqrMae": "0.556",
+  "PTwoVqrBalch": "$-$0.011 [$-$0.043, $+$0.020]",
+  "PTwoVqrBalchP": "0.41",
+  "PTwoVqrFit": "$-$0.012 [$-$0.043, $+$0.018]",
+  "PTwoVqrFitP": "0.40",
+  "PTwoBalchClim": "$-$0.128 [$-$0.213, $-$0.043]",
+  "PTwoBalchClimP": "0.01",
+  "PTwoQuadFit": "$-$0.022 [$-$0.056, $+$0.015]",
+  "PTwoQuadFitP": "0.03",
+  "PTwoEarlyBias": "$+$0.07",
+  "PTwoEarlyN": "57",
+  "PTwoLateBias": "$-$0.12",
+  "PTwoLateN": "25"
+ }
+}

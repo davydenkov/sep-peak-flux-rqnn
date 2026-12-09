@@ -1,0 +1,31 @@
+{
+ "macros": {
+  "EarlyLon": "W59",
+  "EarlyEast": "7",
+  "EarlyBig": "1",
+  "EarlyCme": "1453",
+  "EarlyX": "0.10",
+  "MidLon": "W47",
+  "MidEast": "15",
+  "MidBig": "5",
+  "MidCme": "1582",
+  "MidX": "0.09",
+  "LateLon": "W17",
+  "LateEast": "28",
+  "LateBig": "12",
+  "LateCme": "1544",
+  "LateX": "0.17",
+  "RhoRiseLon": "$-$0.37",
+  "PRiseLon": "0.0001",
+  "PfuA": "18.7",
+  "CmeA": "1674",
+  "XintA": "0.15",
+  "PfuB": "3.4",
+  "CmeB": "1500",
+  "XintB": "0.11",
+  "PfuC": "5.0",
+  "CmeC": "1083",
+  "XintC": "0.09"
+ },
+ "table": "Within 12 h & 43 & W59 & 7 & 0.10 & 1453 & 3.4 & 1 & 0.23 & 0.23 \\\\\n12--24 h & 27 & W47 & 15 & 0.09 & 1582 & 5.2 & 5 & $-$0.07 & $-$0.05 \\\\\nAfter 24 h & 32 & W17 & 28 & 0.17 & 1544 & 19.2 & 12 & $-$0.26 & $-$0.30 \\\\\n"
+}

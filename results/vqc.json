@@ -1,0 +1,27 @@
+{
+ "macros": {
+  "VqThreeQbalch": "0.535",
+  "VqOneQbalch": "0.575",
+  "VqDiffQbalch": "$+$0.000 [$-$0.004, $+$0.005]",
+  "VqOneDiffQbalch": "$+$0.040 [$+$0.005, $+$0.075]",
+  "VqThreeGZx": "0.536",
+  "VqOneGZx": "0.536",
+  "VqDiffGZx": "$+$0.008 [$-$0.002, $+$0.019]",
+  "VqOneDiffGZx": "$+$0.007 [$-$0.005, $+$0.020]",
+  "VqThreeGTx": "0.549",
+  "VqOneGTx": "0.546",
+  "VqDiffGTx": "--",
+  "VqOneDiffGTx": "--",
+  "EntStaged": "0.532",
+  "EntStagedDiff": "$-$0.003 [$-$0.015, $+$0.010]",
+  "EntStagedCyc": "0.484",
+  "EntVq": "0.540",
+  "EntVqDiff": "$+$0.005 [$-$0.004, $+$0.014]",
+  "EntVqCyc": "0.499",
+  "VqBest": "0.528",
+  "VqBestVsFit": "$-$0.019 [$-$0.047, $+$0.009]",
+  "VqBestVsBalch": "$-$0.022 [$-$0.058, $+$0.014]",
+  "VqBestVsQuad": "$+$0.008 [$-$0.030, $+$0.046]"
+ },
+ "table": "Fluence, connection & 0.535 & 0.535 & 0.575 & 0.529 & 8 & 24 \\\\\nSix flare inputs & 0.528 & 0.536 & 0.536 & 0.542 & 28 & 84 \\\\\nTwelve inputs & -- & 0.549 & 0.546 & 0.527 & 60 & 180 \\\\\n"
+}
